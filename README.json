@@ -18,7 +18,7 @@
                 "language": "Ruby",
                 "license": "MIT",
                 "last_commit": "2026-10-06T12:03:09Z",
-                "open_issues": 252,
+                "open_issues": 251,
                 "owner": "heartcombo",
                 "repo": "devise",
                 "stars": 24346,
@@ -157,7 +157,7 @@
                 "open_issues": 17,
                 "owner": "varvet",
                 "repo": "pundit",
-                "stars": 8517,
+                "stars": 8516,
                 "topics": [
                   "ruby"
                 ]
@@ -514,7 +514,7 @@
             "open_issues": 106,
             "owner": "rubysherpas",
             "repo": "paranoia",
-            "stars": 2912,
+            "stars": 2911,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:19.273Z"
@@ -842,11 +842,11 @@
             "id": 9906653,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-10-22T20:17:13Z",
+            "last_commit": "2026-11-28T21:22:54Z",
             "open_issues": 7,
             "owner": "ankane",
             "repo": "chartkick",
-            "stars": 6525,
+            "stars": 6524,
             "topics": [
               "chartjs",
               "charts",
@@ -894,7 +894,7 @@
             "open_issues": 2,
             "owner": "gjtorikian",
             "repo": "html-pipeline",
-            "stars": 2323,
+            "stars": 2324,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:19.273Z"
@@ -1061,8 +1061,8 @@
             "id": 812393,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-27T19:53:33Z",
-            "open_issues": 111,
+            "last_commit": "2026-11-29T13:08:02Z",
+            "open_issues": 109,
             "owner": "ruby-grape",
             "repo": "grape",
             "stars": 10009,
@@ -1180,11 +1180,11 @@
                 "id": 2055965,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-23T12:07:31Z",
-                "open_issues": 1161,
+                "last_commit": "2026-11-28T23:02:13Z",
+                "open_issues": 1164,
                 "owner": "swagger-api",
                 "repo": "swagger-ui",
-                "stars": 29097,
+                "stars": 29096,
                 "topics": [
                   "hacktoberfest",
                   "oas",
@@ -1380,11 +1380,11 @@
             "id": 44935124,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-22T08:22:16Z",
+            "last_commit": "2026-11-29T16:42:35Z",
             "open_issues": 0,
             "owner": "shrinerb",
             "repo": "shrine",
-            "stars": 3279,
+            "stars": 3278,
             "topics": [
               "attachment",
               "background-jobs",
@@ -1664,7 +1664,7 @@
                 "open_issues": 2,
                 "owner": "sidekiq-cron",
                 "repo": "sidekiq-cron",
-                "stars": 1943,
+                "stars": 1942,
                 "topics": [
                   "cron-jobs",
                   "ruby",
@@ -1688,11 +1688,11 @@
             "id": 3195124,
             "language": "Ruby",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T22:06:44Z",
+            "last_commit": "2026-11-29T01:12:13Z",
             "open_issues": 22,
             "owner": "sidekiq",
             "repo": "sidekiq",
-            "stars": 13572,
+            "stars": 13571,
             "topics": [
               "background-jobs",
               "jobs",
@@ -1931,7 +1931,7 @@
             "id": 53374,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:59:21Z",
+            "last_commit": "2026-11-29T17:59:31Z",
             "open_issues": 9,
             "owner": "kpumuk",
             "repo": "meta-tags",
@@ -2061,7 +2061,7 @@
             "open_issues": 19,
             "owner": "bkeepers",
             "repo": "dotenv",
-            "stars": 6768,
+            "stars": 6770,
             "topics": [
               "dotenv",
               "ruby"
@@ -2106,7 +2106,7 @@
             "open_issues": 25,
             "owner": "rubyconfig",
             "repo": "config",
-            "stars": 2171,
+            "stars": 2172,
             "topics": [
               "config",
               "configuration",
@@ -2162,8 +2162,8 @@
             "id": 810796,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-28T13:41:00Z",
-            "open_issues": 90,
+            "last_commit": "2026-11-29T08:25:41Z",
+            "open_issues": 87,
             "owner": "railsadminteam",
             "repo": "rails_admin",
             "stars": 7955,
@@ -2353,7 +2353,7 @@
             "open_issues": 15,
             "owner": "julienXX",
             "repo": "terminal-notifier",
-            "stars": 7389,
+            "stars": 7388,
             "topics": [
               "command-line",
               "notifications",
@@ -2650,11 +2650,11 @@
             "id": 4095287,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-28T15:49:12Z",
-            "open_issues": 189,
+            "last_commit": "2026-11-29T17:39:32Z",
+            "open_issues": 170,
             "owner": "rubocop",
             "repo": "rubocop",
-            "stars": 12923,
+            "stars": 12924,
             "topics": [
               "code-formatter",
               "hacktoberfest",
@@ -2828,7 +2828,7 @@
             "open_issues": 33,
             "owner": "teamcapybara",
             "repo": "capybara",
-            "stars": 10173,
+            "stars": 10176,
             "topics": [
               "hacktoberfest"
             ]
@@ -2851,7 +2851,7 @@
             "open_issues": 63,
             "owner": "thoughtbot",
             "repo": "factory_bot",
-            "stars": 8161,
+            "stars": 8162,
             "topics": [
               "factories",
               "factory-bot",
@@ -2882,7 +2882,7 @@
             "open_issues": 82,
             "owner": "vcr",
             "repo": "vcr",
-            "stars": 6079,
+            "stars": 6078,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:19.273Z"
@@ -2899,11 +2899,11 @@
             "id": 447184,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-23T19:16:02Z",
-            "open_issues": 63,
+            "last_commit": "2026-11-28T22:15:22Z",
+            "open_issues": 62,
             "owner": "rspec",
             "repo": "rspec-rails",
-            "stars": 5270,
+            "stars": 5271,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:19.273Z"
@@ -2953,7 +2953,7 @@
             "open_issues": 40,
             "owner": "thoughtbot",
             "repo": "shoulda-matchers",
-            "stars": 3575,
+            "stars": 3574,
             "topics": [
               "rails",
               "rspec",
@@ -3026,7 +3026,7 @@
             "open_issues": 33,
             "owner": "DatabaseCleaner",
             "repo": "database_cleaner",
-            "stars": 2962,
+            "stars": 2961,
             "topics": [
               "database-cleaner",
               "ruby",
@@ -3096,7 +3096,7 @@
                 "open_issues": 123,
                 "owner": "presidentbeef",
                 "repo": "brakeman",
-                "stars": 7295,
+                "stars": 7294,
                 "topics": [
                   "brakeman",
                   "rails",
@@ -3159,7 +3159,7 @@
                 "open_issues": 52,
                 "owner": "rubysec",
                 "repo": "bundler-audit",
-                "stars": 2764,
+                "stars": 2763,
                 "topics": [
                   "bundler-audit",
                   "dependency-checker",
@@ -3200,7 +3200,7 @@
             "open_issues": 75,
             "owner": "capistrano",
             "repo": "capistrano",
-            "stars": 13011,
+            "stars": 13010,
             "topics": [
               "capistrano",
               "deployment",
@@ -3226,7 +3226,7 @@
             "open_issues": 21,
             "owner": "rack",
             "repo": "rack-attack",
-            "stars": 5764,
+            "stars": 5763,
             "topics": [
               "rack",
               "rack-attack",
@@ -3252,7 +3252,7 @@
             "open_issues": 36,
             "owner": "mina-deploy",
             "repo": "mina",
-            "stars": 4344,
+            "stars": 4343,
             "topics": [
               "deployment",
               "mina",
@@ -3417,7 +3417,7 @@
             "open_issues": 45,
             "owner": "rollbar",
             "repo": "rollbar-gem",
-            "stars": 486,
+            "stars": 485,
             "topics": [
               "crash-reporting",
               "crash-reports",
@@ -3460,7 +3460,7 @@
             "open_issues": 8,
             "owner": "igorkasyanchuk",
             "repo": "rails_db",
-            "stars": 1493,
+            "stars": 1492,
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:19.273Z"
@@ -3497,7 +3497,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:43:58.193Z",
+    "last_updated": "2026-11-29T18:09:13.304Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Ruby Gems for Rails development.",
